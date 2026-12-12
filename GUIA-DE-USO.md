@@ -57,7 +57,7 @@ O **primeiro vídeo da lista** vira o destaque grande. Os outros ficam na fila a
 3. Volte ao **`conteudo.js`**, clique no lápis e, abaixo de `galeria: [`, cole:
 
 ```js
-    { arquivo: 'galeria/temis-de-neon.jpg', titulo: 'Têmis de néon', legenda: 'A deusa da justiça reimaginada como luz de cidade.', data: '2026-10-01', ia: true },
+    { arquivo: '../galeria/temis-de-neon.jpg', titulo: 'Têmis de néon', legenda: 'A deusa da justiça reimaginada como luz de cidade.', data: '2026-10-01', ia: true },
 ```
 
 4. **Commit changes**. Pronto.
