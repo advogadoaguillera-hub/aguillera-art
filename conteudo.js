@@ -55,9 +55,9 @@ window.CONTEUDO = {
      ia      : true = selo "feito com IA".
      --------------------------------------------------------------------- */
   galeria: [
-    { arquivo: 'galeria/temis-neon.svg', titulo: 'Têmis em néon', legenda: 'A deusa da justiça reimaginada como luz de cidade: a venda vira um feixe, a balança vira dois sóis.', data: '2026-09-25', ia: true },
-    { arquivo: 'galeria/espiral-da-lei.svg', titulo: 'A espiral da lei', legenda: 'Cada volta é uma época: Hamurabi no centro, a Constituição de 1988 na borda. A lei cresce, mas nunca recomeça do zero.', data: '2026-09-25', ia: true },
-    { arquivo: 'galeria/balanca-de-estrelas.svg', titulo: 'Balança de estrelas', legenda: 'Dois pratos, duas constelações. Nenhum pesa mais até que se ouça o outro lado.', data: '2026-09-25', ia: true },
+    { arquivo: '../galeria/temis-neon.svg', titulo: 'Têmis em néon', legenda: 'A deusa da justiça reimaginada como luz de cidade: a venda vira um feixe, a balança vira dois sóis.', data: '2026-09-25', ia: true },
+    { arquivo: '../galeria/espiral-da-lei.svg', titulo: 'A espiral da lei', legenda: 'Cada volta é uma época: Hamurabi no centro, a Constituição de 1988 na borda. A lei cresce, mas nunca recomeça do zero.', data: '2026-09-25', ia: true },
+    { arquivo: '../galeria/balanca-de-estrelas.svg', titulo: 'Balança de estrelas', legenda: 'Dois pratos, duas constelações. Nenhum pesa mais até que se ouça o outro lado.', data: '2026-09-25', ia: true },
   ],
 
   /* ---------------------------------------------------------------------
@@ -71,13 +71,13 @@ window.CONTEUDO = {
      --------------------------------------------------------------------- */
   ideias: [
     {
-      arquivo: 'ideias/como-os-juizes-decidem.md',
+      arquivo: '../ideias/como-os-juizes-decidem.md',
       titulo: 'Como os juízes decidem de verdade',
       resumo: 'A lei diz uma coisa; a decisão sai outra. Não é má-fé: é o modo como a cabeça humana funciona, e o Direito ainda finge que não sabe.',
       data: '2026-09-25',
     },
     {
-      arquivo: 'ideias/leis-para-a-inteligencia-artificial.md',
+      arquivo: '../ideias/leis-para-a-inteligencia-artificial.md',
       titulo: 'Estamos fazendo leis para a IA do jeito errado',
       resumo: 'Cada país corre para regular a inteligência artificial. Quase todos repetem o erro de regular o cavalo quando o carro já chegou.',
       data: '2026-09-25',
